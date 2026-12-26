@@ -1,0 +1,44 @@
+    :root {
+      --accent: #a3e635;
+      --accent-hover: #bef264;
+      --accent-text: #000000;
+      --bg-app: #000000;
+      --bg-panel: #121212;
+      --bg-card: #181818;
+      --bg-elevated: #242424;
+      --bg-active: #282828;
+      --text-main: #ffffff;
+      --text-muted: #a3a3a3;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+    }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-app);
+      color: var(--text-main);
+    }
+    .theme-panel { background-color: var(--bg-panel); }
+    .theme-card { background-color: var(--bg-card); border-color: var(--border-subtle); }
+    .theme-link-card { background-color: var(--bg-card); border-color: var(--border-subtle); }
+    .theme-link-card:hover { background-color: var(--bg-elevated); }
+    .theme-elevated { background-color: var(--bg-elevated); }
+    .theme-active { background-color: var(--bg-active); }
+    .theme-border { border-color: var(--border-subtle); }
+    .theme-muted { color: var(--text-muted); }
+    .theme-accent-bg { background-color: var(--accent); color: var(--accent-text); }
+    .theme-accent-bg:hover { filter: brightness(1.1); }
+    .theme-accent-text { color: var(--accent); }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(128, 128, 128, 0.3);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(128, 128, 128, 0.5);
+    }

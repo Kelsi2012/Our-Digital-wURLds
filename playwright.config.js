@@ -15,7 +15,7 @@ module.exports = defineConfig({
     }
   ],
   webServer: {
-    command: 'npm run dev',
+    command: 'npm run dev -- --strictPort',
     url: 'http://127.0.0.1:4173',
     reuseExistingServer: true
   }

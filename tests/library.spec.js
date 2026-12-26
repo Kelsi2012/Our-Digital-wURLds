@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
-const appUrl = '/Our%20Digital%20wURLds%20%E2%80%94%20Your%20Web%20%26%20App%20Library%20(2).html';
+const appUrl = '/';
 
 test.beforeEach(async ({ page }) => {
   await page.goto(appUrl);
