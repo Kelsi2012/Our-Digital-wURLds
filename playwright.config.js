@@ -5,7 +5,7 @@ module.exports = defineConfig({
   fullyParallel: true,
   reporter: 'html',
   use: {
-    baseURL: 'http://127.0.0.1:4173',
+    baseURL: 'http://127.0.0.1:4173/Our-Digital-wURLds/',
     trace: 'on-first-retry'
   },
   projects: [
@@ -16,7 +16,7 @@ module.exports = defineConfig({
   ],
   webServer: {
     command: 'npm run dev -- --strictPort',
-    url: 'http://127.0.0.1:4173',
+    url: 'http://127.0.0.1:4173/Our-Digital-wURLds/',
     reuseExistingServer: true
   }
 });
